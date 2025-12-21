@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+redes/
+.env
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Datos grandes
+data/*.pcap
